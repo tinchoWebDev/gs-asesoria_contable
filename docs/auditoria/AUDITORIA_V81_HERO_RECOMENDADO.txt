@@ -1,0 +1,5 @@
+V81 - Hero recomendado
+- Se reemplazó el titular del inicio por una frase más directa y SEO-friendly: "Asesoría contable para empresas".
+- Se redujo la carga de texto visible del hero y se ordenó la jerarquía: badge, título, bajada, diferenciales y botones.
+- Se ajustaron tamaños, espacios, tarjeta oscura, features y CTAs para evitar que la primera imagen se vea desordenada.
+- Se mantuvo el encuadre de imagen con PC, celular y lapicera visibles.

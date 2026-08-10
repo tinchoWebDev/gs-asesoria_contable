@@ -1,0 +1,6 @@
+V80 - Ajuste fino del texto del hero inicial
+- Título del inicio más compacto y mejor distribuido dentro de la tarjeta.
+- Bajada de texto con menor tamaño y mejor interlineado.
+- Diferenciales ordenados en una grilla más pareja.
+- Botones visibles y proporcionados dentro de la imagen.
+- Se mantiene el encuadre de PC, celular y lapicera.

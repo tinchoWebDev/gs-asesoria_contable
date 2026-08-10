@@ -1,0 +1,3 @@
+Contact: mailto:info@gs-asesoria.com
+Preferred-Languages: es
+Canonical: https://gs-asesoria.com/.well-known/security.txt

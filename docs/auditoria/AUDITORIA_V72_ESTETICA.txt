@@ -1,0 +1,32 @@
+V72 - Revisión estética final
+
+Zonas revisadas y ajustadas:
+1. Contacto del inicio:
+   - Reacomodo visual de la tarjeta izquierda y del formulario.
+   - Botón de WhatsApp corregido para verse como botón real, no como texto verde suelto.
+   - Inputs, textarea y select con estilo más prolijo, mayor contraste y mejor espaciado.
+   - Tarjetas de datos de contacto con mejor alineación y consistencia.
+
+2. Footer del inicio:
+   - Eliminado el problema visual de la bandera que se veía como “US USA”.
+   - Colocada bandera real de Estados Unidos mediante imagen SVG.
+   - Columnas mejor balanceadas, tipografía y espaciados más prolijos.
+
+3. Página USA:
+   - Hero de All In Taxes más equilibrado entre texto y panel de servicios.
+   - Tarjetas del panel derecho con mejor padding, line-height y contraste.
+   - Kicker superior con bandera real de Estados Unidos.
+   - Botones y chips con mejor tamaño y alineación.
+
+4. Recursos/blog del inicio:
+   - Tarjetas más premium, con altura consistente, botón alineado al fondo, mejor sombra y borde superior dorado.
+   - Mejor legibilidad en títulos y textos.
+
+5. Responsive:
+   - Ajustes para tablet y celular en contacto, footer, recursos y USA.
+
+Datos USA conservados:
+- Email: info@allintaxes.com
+- WhatsApp: +1 (645) 206-1187
+- Link WhatsApp: https://wa.me/16452061187
+- Servicio: Apertura de empresas, no limitado solo a LLC.

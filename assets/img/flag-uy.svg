@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200" width="300" height="200">
+  <title>Bandera de Uruguay</title>
+  <g>
+    <rect y="0" width="300" height="22.222" fill="#FFFFFF"/>
+    <rect y="22.222" width="300" height="22.222" fill="#0038A8"/>
+    <rect y="44.444" width="300" height="22.222" fill="#FFFFFF"/>
+    <rect y="66.666" width="300" height="22.222" fill="#0038A8"/>
+    <rect y="88.888" width="300" height="22.222" fill="#FFFFFF"/>
+    <rect y="111.11" width="300" height="22.222" fill="#0038A8"/>
+    <rect y="133.332" width="300" height="22.222" fill="#FFFFFF"/>
+    <rect y="155.554" width="300" height="22.222" fill="#0038A8"/>
+    <rect y="177.776" width="300" height="22.224" fill="#FFFFFF"/>
+  </g>
+  <rect width="127" height="88.888" fill="#FFFFFF"/>
+  <g transform="translate(63.5,44.44)">
+    <g fill="#FCD116" stroke="#C9A012" stroke-width="0.85">
+      <circle r="16.5"/>
+      <rect x="-1.2" y="-30" width="2.4" height="10" rx="0.8"/>
+      <rect x="-1.2" y="20" width="2.4" height="10" rx="0.8"/>
+      <rect x="-1.2" y="-30" width="2.4" height="10" rx="0.8" transform="rotate(60)"/>
+      <rect x="-1.2" y="-30" width="2.4" height="10" rx="0.8" transform="rotate(120)"/>
+    </g>
+    <circle r="6.8" fill="#FCD116"/>
+  </g>
+</svg>

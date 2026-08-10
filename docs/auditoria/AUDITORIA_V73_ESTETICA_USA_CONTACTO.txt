@@ -1,0 +1,16 @@
+AUDITORÍA V73 - Ajustes estéticos y CTA USA
+
+Cambios aplicados:
+- Se reemplazó el botón visible "CONSULTAR USA" por "AGENDÁ TU REUNIÓN" en la cabecera de USA y en Servicios USA.
+- En los botones principales de la sección USA se cambió "Consultar por WhatsApp" por "Agendá tu reunión".
+- En la llamada de contacto USA se cambió el botón a "Agendar reunión por WhatsApp".
+- Se mejoró la estética del hero principal: mejor lectura del texto, overlay premium y contenedor sutil para evitar que el texto se pierda sobre la imagen.
+- Se mejoró el bloque CTA de consulta profesional: más equilibrado, con caja premium, mejor espaciado y botón alineado.
+- Se ajustó el bloque de contacto para escritorio y móvil: títulos menos desbordados, tarjetas con mejor respiración y formulario más limpio.
+- Se refinó la página USA: hero más balanceado, tarjetas más prolijas y botón de agenda más claro.
+- Se compactó y ordenó el footer para evitar columnas con demasiado aire o textos visualmente sueltos.
+
+Datos USA mantenidos:
+- Email: info@allintaxes.com
+- WhatsApp: +1 (645) 206-1187
+- Link WhatsApp: https://wa.me/16452061187

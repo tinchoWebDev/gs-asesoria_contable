@@ -1,0 +1,10 @@
+AUDITORÍA V71 - Cambios solicitados
+
+1. Email de USA actualizado a info@allintaxes.com en páginas USA, contacto USA, footer USA y datos estructurados JSON-LD.
+2. Servicios USA corregidos: se corrigió la referencia de servicio para que figure “Apertura de empresas”.
+3. Botones de cambio de país corregidos:
+   - “ACCEDER A USA” ahora muestra la bandera de Estados Unidos mediante icono SVG.
+   - Se eliminaron duplicaciones/etiquetas visibles innecesarias en el botón.
+   - “VOLVER A URUGUAY” ahora muestra solo la bandera de Uruguay + texto, sin UY visible.
+4. Se mantuvieron teléfono y WhatsApp USA: +1 (645) 206-1187 / wa.me/16452061187.
+5. Se actualizó llms.txt para GEO/LLM discovery con email y servicios USA correctos.

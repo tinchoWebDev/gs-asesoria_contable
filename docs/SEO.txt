@@ -1,0 +1,334 @@
+================================================================================
+  REGISTRO DE CAMBIOS — GS ASESORÍA / ALL IN TAXES
+  Documentación técnica + inventario de palabras clave que enviaste al chat
+================================================================================
+
+
+──────────────────────────────────────────────────────────────────────────────
+0) QUÉ PASÓ CON TUS PALABRAS CLAVE (lectura importante)
+──────────────────────────────────────────────────────────────────────────────
+
+  · No “desaparecieron”. En SEO profesional NO se meten todas las frases en un
+    solo archivo ni en un solo párrafo: Google premia páginas con una intención
+    clara y texto útil. Repartir términos en varias URLs (servicio + blog) es lo
+    correcto.
+
+  · En el proyecto ya hay páginas y metadatos que cubren esas intenciones:
+    /contador-para-empresas-uruguay/, /contador-montevideo/, /servicios/,
+    /liquidacion-impuestos/, /liquidacion-sueldos-bps/, /certificados-contables/,
+    /facturacion-electronica-dgi-cfe/, URLs de certificados por banco, IRPF/IASS,
+    SAS, unipersonal, hub en el inicio (#servicios-especificos-google), blog,
+    y sitemap.xml para que Google descubra las URLs.
+
+  · El archivo SEO.txt anterior era una bitácora de cambios de diseño (hero USA,
+    hero Uruguay, CSS): por eso no listaba frase por frase lo que vos mandaste.
+
+  · Aparecer en Google NO es instantáneo: hay que publicar en el dominio real,
+    que Google rastree (Search Console, sitemap), y compite con otros sitios.
+    Nadie puede garantizar el primer puesto solo por meter palabras en un .txt.
+
+  · Si falta alguna frase concreta en título/H1/cuerpo de una URL, el siguiente
+    paso es editar ESA página (o crear una entrada de blog) con texto natural,
+    no duplicar clones.
+
+  Abajo: TUS LISTAS tal como las enviaste + tabla dónde encajan en el sitio.
+
+
+──────────────────────────────────────────────────────────────────────────────
+0.1) Primera lista que enviaste (frases generales Uruguay)
+──────────────────────────────────────────────────────────────────────────────
+
+  contador en Uruguay
+  contador en Montevideo
+  estudio contable en Uruguay
+  estudio contable online
+  servicios contables para empresas
+  asesoramiento contable y fiscal
+  contador público para empresas
+  estudio contable para pymes
+  contador para emprendedores
+  liquidación de impuestos Uruguay
+  gestión DGI y BPS
+
+
+──────────────────────────────────────────────────────────────────────────────
+0.2) Segunda lista (GEO Montevideo + menú + clusters por servicio)
+──────────────────────────────────────────────────────────────────────────────
+
+  (GEO / intención local)
+  contador en Montevideo
+  estudio contable en Montevideo
+  contador en Prado Montevideo
+  contador cerca de mí
+  estudio contable cerca de mí
+  contador en Uruguay online
+  contador para empresas en Montevideo
+  asesoría contable en Montevideo
+
+  (Bloque tipo menú / negocio)
+  Servicios contables para empresas
+  Liquidación de impuestos DGI
+  Liquidación de sueldos y BPS
+  Certificados contables para bancos
+  Apertura de empresas en Uruguay
+  IRPF e IASS
+  Facturación electrónica
+  Contacto
+  Blog / Guías contables
+
+  --- DGI ---
+  gestión DGI Uruguay
+  declaraciones DGI
+  liquidación de IVA Uruguay
+  declaración jurada DGI
+  facturación electrónica DGI
+  certificados DGI
+  contador para DGI
+  regularización DGI
+
+  --- BPS / sueldos ---
+  liquidación de sueldos Uruguay
+  nóminas BPS
+  aportes BPS empresas
+  contador para BPS
+  liquidación de aguinaldo licencia salario vacacional
+  alta de empleados BPS
+  recibos de suelo Uruguay
+
+  --- Empresas y sociedades ---
+  abrir empresa en Uruguay
+  constitución de SAS Uruguay
+  contador para SAS Uruguay
+  contador para SRL Uruguay
+  apertura de empresa unipersonal
+  asesoramiento para abrir empresa
+  empresa unipersonal DGI BPS
+
+  --- Certificados contables ---
+  certificado de ingresos contador
+  certificación contable Uruguay
+  certificado contable para banco
+  certificado de ingresos Scotiabank Uruguay
+  certificado de ingresos ANDA
+  certificado de ingresos Porto Seguro
+  ventas posteriores al cierre
+  informe contable para banco
+
+  --- Impuestos personales ---
+  declaración IRPF Uruguay
+  declaración IASS Uruguay
+  contador para IRPF
+  devolución FONASA
+  declaración de impuestos personas físicas
+
+  Palabras GEO local
+
+
+──────────────────────────────────────────────────────────────────────────────
+0.3) Mapeo orientativo: frase / tema → URL en este proyecto (gs-asesoria.com)
+──────────────────────────────────────────────────────────────────────────────
+
+  Intención principal “contador / estudio Uruguay + Montevideo + online”
+    → /  (title + meta + JSON-LD en <head>)
+    → /contador-para-empresas-uruguay/  (pilar “contador para empresas”)
+    → /contador-montevideo/
+    → /contador-online-uruguay/
+
+  Pymes / emprendedores / empresas (segmentos)
+    → /contador-para-pymes-uruguay/  (enlaza a pilar empresas)
+    → /contador-para-empresas-uruguay/
+
+  Liquidación impuestos / DGI / IVA
+    → /liquidacion-impuestos/
+    → /liquidacion-iva-dgi/
+
+  Sueldos / BPS
+    → /liquidacion-sueldos-bps/
+    → /liquidacion-sueldos/  (si existe como variante)
+
+  Gestión trámites DGI BPS MTSS RUPE
+    → /gestion-tramites-dgi-bps-mtss-rupe/
+
+  Facturación electrónica
+    → /facturacion-electronica-dgi-cfe/
+    → /facturacion-electronica/
+    → blog/facturacion-electronica-dgi-uruguay/
+
+  Certificados / bancos
+    → /certificados-contables/
+    → /certificado-de-ingresos-scotiabank/
+    → /certificado-de-ingresos-anda/
+    → /certificado-de-ingresos-porto/
+    → blog/certificado-de-ingresos-contador-uruguay/
+
+  Apertura empresas / SAS / SRL / unipersonal
+    → /apertura-empresas-sas/
+    → /contador-para-sas-uruguay/
+    → /apertura-unipersonal-uruguay/
+    → /contador-para-unipersonal/
+    → blog/como-abrir-una-sas-en-uruguay/
+
+  IRPF / IASS
+    → /declaracion-irpf-iass/
+    → /irpf-iass/
+    → blog/irpf-iass-uruguay/
+
+  Asesoramiento integral / automatización
+    → /asesoramiento-integral/
+    → /automatizacion-contable-ia/
+
+  Contacto
+    → /contacto/  y anclas #contacto en index
+
+  Blog / guías (long-tail)
+    → /blog/ y artículos bajo /blog/...
+
+  “Cerca de mí” / Prado
+    → Refuerzo típico: ficha Google Business + menciones naturales en
+      /contador-montevideo/ (si corresponde al negocio real). No hay que clonar
+      diez landings por barrio sin contenido único.
+
+  Nota: Revisá cada HTML para ver que H1 y párrafos mencionen las variantes que
+  más te importen; el mapeo de arriba es la arquitectura actual del repo.
+
+
+ARCHIVOS TOCABLES
+--------------------------------------------------------------------------------
+· usa.html
+· index.html
+· assets/css/index.css
+
+
+──────────────────────────────────────────────────────────────────────────────
+A) PÁGINA USA — usa.html + CSS
+──────────────────────────────────────────────────────────────────────────────
+
+A.1 Estructura HTML del hero
+  · El panel con “Servicios principales” (grid 01–04 + párrafo usa-note) se sacó
+    del hero y pasó a una nueva sección:
+      <section class="section section--dark usa-principales"
+               id="servicios-principales-usa"
+               aria-labelledby="usa-principales-heading">
+    · Dentro: <h3 id="usa-principales-heading">Servicios principales</h3>
+  · El hero quedó solo con: bandera (usa-hero-media), overlay, y el bloque
+    .usa-copy.usa-copy--glass (kicker, h1, lead, usa-trust, usa-actions).
+
+A.2 Contenido / copy del hero
+  · Kicker (.usa-kicker): texto actual “All In Taxes” (antes “Servicios para
+    Estados Unidos”). Se mantiene el ícono bandera USA.
+
+A.3 Cabecera — efecto “cristal” (solo CSS, clase body usa-page)
+  · Fondo más transparente tipo home: rgba bajo, border-bottom claro, sombra,
+    backdrop-filter + -webkit-backdrop-filter (saturate + blur).
+  · Enlaces del nav con text-shadow para legibilidad sobre el hero.
+  · En ≤900px: variante algo más opaca coherente con móvil (no header sólido
+    genérico del resto del sitio en esa media).
+
+A.4 Hero bajo header fijo
+  · margin-top: calc(-1 * var(--header-h)) en el hero para unificar visualmente
+    bandera + header.
+  · padding-top con compensación de altura del header para que el texto no quede
+    tapado.
+
+A.5 Altura del hero USA — primera pantalla
+  · section.usa-hero--premium con min-height 100vh y 100svh, max-height none.
+  · display flex, flex-direction column, align-items center, justify-content
+    center para centrar el .container en el viewport.
+  · Objetivo UX: la sección siguiente (#servicios-principales-usa) no asoma en el
+    primer viewport hasta hacer scroll (misma lógica que el home Uruguay).
+
+A.6 Grid del hero
+  · De dos columnas a una: body.page-fixed-v67.usa-page .usa-grid con una
+    columna, max-width ~610px, centrado con márgenes auto.
+
+A.7 Bloque .usa-copy--glass (tamaño “caja” tipo hero Uruguay)
+  · max-width 610px (escritorio), 550px en ≤1280px; en ≤900px ancho 100% del
+    contenedor con padding 22px y border-radius 22px.
+  · padding y border-radius alineados con .hero__content del home (24px 28px
+    26px, radius 24px en desktop).
+
+A.8 Tipografía solo dentro del glass (selectores hijos)
+  · .usa-kicker más compacto (tamaño letra, padding, letter-spacing).
+  · .usa-title con clamp menor, márgenes reducidos, max-width 100%.
+  · .usa-lead con tamaño e interlineado ajustados.
+  · .usa-trust: márgenes, gap, spans con fuente y altura menores.
+  · .usa-actions: gap y botones más compactos (min-height, padding, font-size).
+  · Media ≤900px: ajustes extra para título, lead y trust en móvil.
+
+A.9 Sección .usa-principales
+  · padding vertical con clamp.
+  · .usa-panel con max-width 880px centrado.
+  · h3 del panel: width fit-content, margin horizontal auto, text-align center,
+    para centrar el título “SERVICIOS PRINCIPALES” y la línea decorativa (::after)
+    bajo el texto.
+
+A.10 Otros estilos USA ya existentes reutilizados
+  · Panel h3 comparte patrón de ceja con degradé + ::after como otras secciones
+    usa-page (servicios-usa, cómo trabajamos, contacto).
+
+
+──────────────────────────────────────────────────────────────────────────────
+B) PÁGINA INICIO URUGUAY — index.html + CSS
+──────────────────────────────────────────────────────────────────────────────
+
+B.1 Sección #nosotros
+  · El <span class="eyebrow">Quiénes somos</span> dejó de estar en
+    .section-heading--center y pasó al inicio de .about-copy, inmediatamente
+    antes del primer <p>.
+  · El <h2> “Contabilidad moderna, humana y eficiente.” sigue en el heading
+    centrado arriba del .about-grid.
+
+B.2 CSS #nosotros
+  · Reglas dedicadas a #nosotros .about-copy > .eyebrow (alineación izquierda,
+    mismo tratamiento degradé / línea que antes tenía .section-heading .eyebrow).
+  · #elegirnos y .conversion-band mantienen eyebrow centrado en reglas aparte
+    (no se rompió su presentación).
+
+B.3 Cabecera home — más transparente
+  · body.page-fixed-v67.home:not(.usa-page) .site-header: menor alpha del fondo,
+    borde y sombra más suaves, blur un poco mayor.
+  · En ≤900px: variante mobile coherente (menos opaca que el .site-header por
+    defecto del media query genérico).
+
+B.4 Hero home — primera pantalla completa
+  · main#contenido > section.hero:first-child: min-height 100vh / 100svh,
+    max-height none (anula límites que acortaban el hero).
+  · section.hero .hero__inner: misma min-height en viewport.
+  · Efecto: .hero-overlay y la imagen cubren toda la altura visible; bloques como
+    .premium-differentials quedan debajo del fold al cargar.
+
+
+──────────────────────────────────────────────────────────────────────────────
+C) RESUMEN POR TIPO DE TRABAJO
+──────────────────────────────────────────────────────────────────────────────
+  · Maquetación / layout: reorganización USA, grid una columna, alturas 100svh.
+  · UI / marca: header cristal USA; header home más liviano; kicker “All In
+    Taxes”; centrado del h3 en servicios principales USA.
+  · Tipografía: escalado del contenido dentro de usa-copy--glass.
+  · UX / lectura: eyebrow “Quiénes somos” junto al copy en nosotros; primera
+    pantalla completa en home y USA.
+  · Accesibilidad: aria-labelledby en servicios-principales-usa; text-shadow en
+    nav USA para contraste sobre fondo variable.
+  · Archivos sin cambios directos en esta bitácora: servicios-usa/, otros
+    pilares, sitemap, si no se editaron en la misma tanda.
+
+
+──────────────────────────────────────────────────────────────────────────────
+D) ALL IN TAXES / USA (palabras de negocio en usa.html)
+──────────────────────────────────────────────────────────────────────────────
+  · taxes USA, apertura de empresas, EIN, ITIN, atención online en español:
+    siguen en h1, párrafos y secciones de /usa.html (y servicios-usa si aplica).
+  · Kicker del hero USA: “All In Taxes” (marca); la bandera indica EE.UU.
+
+
+──────────────────────────────────────────────────────────────────────────────
+E) PENDIENTES OPCIONALES (no hechos aquí)
+──────────────────────────────────────────────────────────────────────────────
+  · Añadir en el menú USA un enlace a #servicios-principales-usa.
+  · Validar Lighthouse / contraste con header muy transparente.
+  · Deploy y pruebas en entorno real.
+
+
+================================================================================
+  Fin del registro
+================================================================================

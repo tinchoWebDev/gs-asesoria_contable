@@ -1,0 +1,1 @@
+Validación OK: JSON-LD parseable, canonicals presentes, un H1 por página, sin enlaces internos rotos detectados. Schema de Service se limita a páginas de servicios y Article se usa en blog.

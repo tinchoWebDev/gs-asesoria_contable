@@ -1,0 +1,14 @@
+V76 - Footer optimizado
+
+Cambios realizados:
+- Se redujo la altura visual del footer para eliminar el espacio negro vacío.
+- Se reorganizó el footer en tarjetas compactas para marca, empresas, personas, USA y contacto.
+- Se agregó una barra inferior con copyright, atención online y accesos rápidos.
+- Se agregó botón inferior "Agendá tu reunión" y acceso a "Servicios USA".
+- Se mantuvieron los enlaces de contacto y WhatsApp existentes.
+- Se validó que no queden enlaces internos rotos en archivos HTML, CSS, imágenes y JS.
+
+Objetivo visual:
+- Footer más compacto.
+- Menos espacio negro sin contenido.
+- Mejor aprovechamiento horizontal y vertical del área final de la página.

@@ -1,0 +1,39 @@
+AUDITORÍA V82 - SEO, GEO y paleta visual
+Fecha: 2026-05-11
+
+Cambios aplicados:
+1. SEO técnico
+- Se actualizaron titles y meta descriptions de todas las páginas con textos únicos, más específicos y orientados a búsqueda local/servicio.
+- Se normalizaron canonical URLs, robots meta, Open Graph, Twitter Cards y theme-color.
+- Se agregaron metadatos de idioma, autor, teléfono y geolocalización general para Montevideo/Uruguay o Estados Unidos según corresponda.
+- Se actualizó sitemap.xml con lastmod en todas las URLs.
+- Se conservaron URLs internas existentes sin romper enlaces.
+
+2. GEO / búsqueda local y motores de IA
+- Se reforzó el posicionamiento semántico como estudio contable online en Uruguay, con base en Montevideo.
+- Se actualizó llms.txt con resumen claro para motores de IA, servicios, datos de contacto, entidades fiscales y URLs principales.
+- Se agregó JSON-LD con @graph: organización, servicio profesional/local, sitio web, página, breadcrumbs, servicios y artículos.
+- Se mantuvo All In Taxes como entidad USA vinculada a GS Asesoría.
+
+3. Datos estructurados
+- Se reemplazaron schemas repetidos por un grafo JSON-LD más ordenado.
+- Se agregaron BreadcrumbList en todas las páginas.
+- Se agregaron Service schemas en páginas de servicios.
+- Se agregaron BlogPosting schemas en artículos del blog.
+- Se dejó FAQPage solo en /servicios/ para evitar marcado FAQ repetido en muchas páginas.
+
+4. Colores y accesibilidad visual
+- Se agregó una capa CSS V82 al final de index.css y usa.css.
+- Se normalizó la paleta premium: negro azulado, oro sobrio, marfil cálido y textos de alto contraste.
+- Se mejoró contraste en tarjetas, botones, secciones claras, FAQ, footer, formularios y CTAs.
+- Se agregaron estados focus-visible para navegación por teclado.
+
+5. Rendimiento / UX
+- Se agregaron dimensiones a imágenes conocidas para reducir saltos visuales.
+- Se priorizó la carga de imágenes hero en el inicio.
+- Se ajustó el texto principal del hero para reforzar Uruguay sin perder el estilo visual.
+
+Recomendado después de subir:
+- Enviar sitemap.xml en Google Search Console.
+- Probar datos estructurados en Rich Results Test / Schema Markup Validator.
+- Verificar Core Web Vitals una vez publicado en hosting real.

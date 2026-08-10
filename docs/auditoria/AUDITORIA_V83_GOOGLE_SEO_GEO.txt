@@ -1,0 +1,45 @@
+AUDITORÍA V83 - GOOGLE SEO / GEO / PAGE EXPERIENCE
+Fecha: 2026-05-11
+
+Objetivo:
+Aplicar una ronda completa de mejoras técnicas, de contenido y de estructura alineadas con buenas prácticas actuales de Google Search Central para crawlability, indexación, contenido útil, datos estructurados, enlazado interno, sitemaps, robots, señales locales y experiencia de página.
+
+Cambios principales realizados:
+1. Se crearon o expandieron páginas específicas por intención de búsqueda:
+   - contador-online-uruguay
+   - contador-montevideo
+   - contador-para-sas-uruguay
+   - contador-para-unipersonal
+   - contador-para-pymes-uruguay
+   - apertura-unipersonal-uruguay
+   - liquidacion-iva-dgi
+   - liquidacion-sueldos-bps
+   - declaracion-irpf-iass
+   - facturacion-electronica-dgi-cfe
+   - certificado-de-ingresos-scotiabank
+   - certificado-de-ingresos-anda
+   - certificado-de-ingresos-porto
+
+2. Se fortaleció la página Nosotros con datos de entidad, responsable profesional, ubicación, contacto y enfoque de trabajo.
+3. Se mejoró el enlazado interno desde home, servicios, blog y footer hacia páginas específicas de alto valor SEO/local.
+4. Se normalizaron canonicals, robots meta, Open Graph, Twitter Cards, geo meta y fecha de actualización.
+5. Se regeneró JSON-LD en páginas principales con Organization/AccountingService, LocalBusiness, Person, WebSite, WebPage, BreadcrumbList, Service y FAQPage cuando hay FAQ visible.
+6. Se actualizó sitemap.xml con 40 URLs indexables y lastmod 2026-05-11.
+7. Se actualizó robots.txt permitiendo rastreo y declarando sitemap.
+8. Se actualizó llms.txt con resumen de entidad y mapa de servicios.
+9. Se agregaron humans.txt, security.txt, .htaccess y _headers para soporte de hosting, caché, seguridad básica y performance.
+10. Se agregaron imágenes WebP para hero y logos, y se dejó CSS final para mejorar contraste, accesibilidad, tarjetas SEO, hubs y responsive.
+11. Se agregó skip-link y main id en páginas para accesibilidad y mejor experiencia.
+12. Se corrigieron enlaces sociales duplicados/falsos en footer social cuando aparecían apuntando todos a Instagram.
+
+Pendiente fuera del ZIP:
+- Subir la versión al hosting.
+- Verificar propiedad en Google Search Console.
+- Enviar sitemap.xml en Search Console.
+- Validar URLs importantes con URL Inspection.
+- Probar Rich Results Test para páginas con FAQ/Service/LocalBusiness.
+- Medir PageSpeed Insights una vez publicada.
+- Revisar/optimizar Google Business Profile y reseñas reales.
+
+Nota:
+Google no garantiza posiciones ni indexación por aplicar estas mejoras. Lo implementado facilita rastreo, comprensión del sitio, coherencia local y calidad de contenido visible.

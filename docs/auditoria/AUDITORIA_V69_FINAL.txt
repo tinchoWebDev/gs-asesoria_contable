@@ -1,0 +1,30 @@
+AUDITORÍA V69 FINAL - GS ASESORÍA / ALL IN TAXES
+
+Cambios aplicados:
+1) Estética general
+- Se normalizaron tarjetas de Recursos/Blog para que tengan altura pareja, mejor contraste, padding consistente y botones legibles.
+- Se corrigió la página Contacto para que el formulario tenga la misma estructura visual y campos que el formulario del inicio.
+- Se ordenaron secciones SEO que estaban quedando dentro del footer.
+- Se agregó una capa final de CSS responsive para desktop, tablet y celular.
+
+2) Página USA / All In Taxes
+- Se actualizó el teléfono visible a +1 (645) 206-1187.
+- Todos los enlaces de WhatsApp de las páginas USA apuntan a https://wa.me/16452061187.
+- Se incorporó logo All In Taxes en header/footer de páginas USA.
+- Se agregó bloque final de contacto específico USA.
+- Se corrigió schema JSON-LD con teléfono USA y servicios: Taxes USA, apertura de empresas, EIN e ITIN.
+
+3) SEO/GEO técnico
+- Se corrigieron enlaces internos rotos por Contacto/ con mayúscula.
+- Se corrigió script JS mal enlazado en servicios-usa.
+- Se actualizaron title, description, canonical, OG y Twitter Cards en páginas principales.
+- Se reforzó JSON-LD con dirección, área servida, contacto y servicios.
+- Se actualizó sitemap.xml con /servicios-usa/, /contador-online-uruguay/ y /contador-montevideo/.
+- Se actualizó llms.txt para mejor interpretación por buscadores y motores de IA.
+
+4) Pendiente recomendado al publicar
+- Subir el ZIP al hosting y verificar en Search Console la indexación del sitemap.
+- Si se dispone de redes sociales oficiales, reemplazar los enlaces de footer-social por URLs reales.
+
+
+V70/V72: Se reemplazó el logo visible de All In Taxes por una versión optimizada de 620x381 px, con el mismo encuadre nominal que el logo de GS Uruguay, y se mantuvo una versión cuadrada para Open Graph/Twitter.
